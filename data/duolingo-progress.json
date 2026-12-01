@@ -2008,5 +2008,17 @@
     "session_time": 0,
     "streak": 335,
     "xp_today": 15
+  },
+  "2026/11/30": {
+    "number_of_sessions": 1,
+    "session_time": 0,
+    "streak": 336,
+    "xp_today": 12
+  },
+  "2026/12/01": {
+    "number_of_sessions": 0,
+    "session_time": 0,
+    "streak": 337,
+    "xp_today": 0
   }
 }
