@@ -2074,5 +2074,17 @@
     "session_time": 660,
     "streak": 346,
     "xp_today": 110
+  },
+  "2026/12/11": {
+    "number_of_sessions": 0,
+    "session_time": 0,
+    "streak": 347,
+    "xp_today": 0
+  },
+  "2026/12/12": {
+    "number_of_sessions": 1,
+    "session_time": 221,
+    "streak": 348,
+    "xp_today": 33
   }
 }
