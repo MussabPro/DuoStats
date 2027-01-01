@@ -2194,5 +2194,11 @@
     "session_time": 214,
     "streak": 366,
     "xp_today": 47
+  },
+  "2026/12/31": {
+    "number_of_sessions": 0,
+    "session_time": 0,
+    "streak": 367,
+    "xp_today": 0
   }
 }
